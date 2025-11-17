@@ -1,0 +1,19 @@
+{
+  "interakcje": [
+    {
+      "leki_id": ["med-002", "med-004"],
+      "poziom": "wysoki",
+      "opis": "Stosowanie Ibuprofenu (med-002) i Warfaryny (med-004) jednocześnie znacząco zwiększa ryzyko krwawienia."
+    },
+    {
+      "leki_id": ["med-003", "med-004"],
+      "poziom": "wysoki",
+      "opis": "Stosowanie Aspiryny (med-003) i Warfaryny (med-004) zwiększa ryzyko krwotoku."
+    },
+    {
+      "leki_id": ["med-002", "med-003"],
+      "poziom": "średni",
+      "opis": "Łączenie Ibuprofenu (med-002) i Aspiryny (med-003) może zwiększać ryzyko podrażnienia żołądka."
+    }
+  ]
+}

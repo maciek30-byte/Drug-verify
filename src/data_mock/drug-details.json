@@ -1,0 +1,34 @@
+[
+  {
+    "id": "med-001",
+    "nazwa": "Apap (Paracetamol)",
+    "kategoria": "Przeciwbólowy",
+    "substancja": "Paracetamolum",
+    "opis": "Lek przeciwbólowy i przeciwgorączkowy.",
+    "skutki_uboczne": "Nudności, reakcje alergiczne skórne."
+  },
+  {
+    "id": "med-002",
+    "nazwa": "Ibuprom (Ibuprofen)",
+    "kategoria": "Przeciwbólowy",
+    "substancja": "Ibuprofenum",
+    "opis": "Niesteroidowy lek przeciwzapalny (NLPZ).",
+    "skutki_uboczne": "Podrażnienie żołądka, nudności, bóle głowy."
+  },
+  {
+    "id": "med-003",
+    "nazwa": "Polopiryna (Aspiryna)",
+    "kategoria": "Przeciwbólowy",
+    "substancja": "Acidum acetylsalicylicum",
+    "opis": "Lek przeciwbólowy, przeciwgorączkowy i przeciwzapalny.",
+    "skutki_uboczne": "Podrażnienie żołądka, ryzyko krwawienia."
+  },
+  {
+    "id": "med-004",
+    "nazwa": "Warfin (Warfaryna)",
+    "kategoria": "Przeciwzakrzepowy",
+    "substancja": "Warfarinum",
+    "opis": "Lek przeciwzakrzepowy z grupy antagonistów witaminy K.",
+    "skutki_uboczne": "Krwawienia, nudności, bóle głowy."
+  }
+]

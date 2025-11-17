@@ -1,0 +1,26 @@
+[
+  {
+    "id": "med-001",
+    "nazwa": "Apap (Paracetamol)",
+    "kategoria": "Przeciwbólowy",
+    "substancja": "Paracetamolum"
+  },
+  {
+    "id": "med-002",
+    "nazwa": "Ibuprom (Ibuprofen)",
+    "kategoria": "Przeciwbólowy",
+    "substancja": "Ibuprofenum"
+  },
+  {
+    "id": "med-003",
+    "nazwa": "Polopiryna (Aspiryna)",
+    "kategoria": "Przeciwbólowy",
+    "substancja": "Acidum acetylsalicylicum"
+  },
+  {
+    "id": "med-004",
+    "nazwa": "Warfin (Warfaryna)",
+    "kategoria": "Przeciwzakrzepowy",
+    "substancja": "Warfarinum"
+  }
+]
