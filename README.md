@@ -1,73 +1,58 @@
-# React + TypeScript + Vite
+# Drugs Interaction Verifier
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplikacja webowa do weryfikacji interakcji między lekami. Pozwala użytkownikom dodawać leki do koszyka i sprawdzać potencjalne niebezpieczne interakcje między nimi.
 
-Currently, two official plugins are available:
+## Funkcjonalności
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Przeglądanie listy dostępnych leków
+- Dodawanie leków do koszyka
+- Automatyczne wykrywanie interakcji między lekami
+- System ostrzeżeń o potencjalnych zagrożeniach (poziomy: wysoki, średni)
+- Wyszukiwanie leków po nazwie
+- Szczegółowe informacje o każdym leku
 
-## React Compiler
+## Technologie
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React 19** + TypeScript
+- **Vite** - narzędzie do budowania
+- **Tailwind CSS** - stylowanie
+- **React Router** - routing
+- **Vitest** - testy jednostkowe
+- **json-server** - mock API
 
-## Expanding the ESLint configuration
+## Instalacja i uruchomienie
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+```bash
+# Zainstaluj zależności
+npm install
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+# Uruchom aplikację w trybie deweloperskim
+npm run dev
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+# W osobnym terminalu uruchom mock API
+npm run mock-api
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## Dostępne skrypty
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm run dev          # Uruchom aplikację (dev)
+npm run build        # Zbuduj aplikację
+npm run preview      # Podgląd produkcyjnej wersji
+npm run lint         # Sprawdź kod
+npm run test         # Uruchom testy
+npm run test:ui      # Uruchom testy z interfejsem UI
+npm run test:coverage # Raport pokrycia testami
+npm run mock-api     # Uruchom mock API na porcie 3001
 ```
+
+## Architektura
+
+Projekt wykorzystuje architekturę opartą na domenach:
+- `Domains/Drugs` - zarządzanie lekami
+- `Domains/Basket` - koszyk i wykrywanie interakcji
+- `shared` - współdzielone komponenty, hooki i narzędzia
+
+## Licencja
+
+Private project
